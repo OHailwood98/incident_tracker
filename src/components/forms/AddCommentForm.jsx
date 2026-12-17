@@ -12,7 +12,7 @@ const AddCommentForm = ({ addMessage, status, error }) => {
   const [message, setMessage] = useState("");
   const username = useSelector((state) => state.user.username);
 
-  if (status.statusStr === "CLOSED") {
+  if (status?.statusStr === "CLOSED") {
     return (
       <div>
         <h4>Comments cannot be added to a Closed Incident</h4>
